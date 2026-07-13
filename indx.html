@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>علبة HTML</title>
+
+<style>
+body{
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#1e1e1e;
+    font-family:Arial,sans-serif;
+}
+
+.box{
+    width:320px;
+    height:200px;
+    background:linear-gradient(135deg,#2196F3,#00BCD4);
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,.4);
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    transition:0.4s;
+}
+
+.box:hover{
+    transform:scale(1.05);
+    box-shadow:0 20px 45px rgba(0,0,0,.6);
+}
+
+h2{
+    margin:0;
+    font-size:30px;
+}
+
+p{
+    margin-top:10px;
+    font-size:18px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="box">
+    <h2>مرحباً 👋</h2>
+    <p>هذه علبة مصنوعة بـ HTML وCSS</p>
+</div>
+
+</body>
+</html>
